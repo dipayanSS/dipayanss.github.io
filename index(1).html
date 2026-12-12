@@ -1,0 +1,77 @@
+<!doctype html><html lang=en><meta charset=utf-8><meta name=viewport content="width=device-width,initial-scale=1"><meta name="description" content="DS on quantum many-body dynamics, Floquet systems and trapped ions. Plus manga, music and cats at meowosenpai."><title>DS</title>
+<style>
+*{box-sizing:border-box}body{--bg:#f6f7f9;--ink:#222933;--a:#365f97;--panel:#fff;--wash:#e1ebfa;--font:system-ui;margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 system-ui;--line:color-mix(in srgb,var(--ink) 15%,transparent);padding-bottom:110px}
+body.B{--bg:#edf2f6;--a:#176767;--wash:#cbece8;background-image:radial-gradient(var(--line) .7px,transparent .8px);background-size:19px 19px}
+body.C,.cat{--bg:#fbf7ef;--ink:#362d2b;--a:#9b484a;--wash:#f6dfd7;--font:Georgia;background-image:none}
+body.cat{--bg:#fff6f3;--a:#94445e;--wash:#f9d9df}
+body.dark{--bg:#151920;--panel:#242a33;--ink:#eef1f6;--a:#a2caff;--wash:#283c53}body.dark.cat,body.dark.C{--bg:#211b20;--panel:#31262b;--wash:#502f3e;--a:#ffb5bc}
+a,button,select{color:inherit;text-decoration:none;font:inherit;cursor:pointer}button,select{background:none;border:none;padding:6px 10px}option{background:var(--panel)}a:hover,button:hover{color:var(--a)}header,nav,.bar,.row,aside{display:flex;align-items:center;justify-content:space-between;gap:12px}header,main{width:min(1060px,90%);margin:auto}header{padding:26px 0}strong{font:700 26px var(--font);letter-spacing:-1.2px}nav,aside,dialog{border:1px solid var(--line);background:color-mix(in srgb,var(--panel) 88%,transparent);backdrop-filter:blur(20px);box-shadow:0 9px 32px #192b4610;border-radius:32px;padding:5px;font-size:14px}nav{gap:0}nav a{padding:9px 15px;border-radius:24px;white-space:nowrap}nav a.active,.pill{background:var(--wash);color:var(--a)}.pill{display:inline-block;padding:8px 16px;border-radius:30px;font-size:14px}aside{position:fixed;bottom:14px;right:3%;z-index:5;padding:4px 12px;font-size:13px}.hero{display:grid;grid-template-columns:1.35fr 1fr;align-items:center;gap:7%;padding:55px 0 70px}.art{position:relative;display:grid;place-items:center;color:var(--a)}svg{width:100%;display:block}.art button{position:absolute;bottom:4%;background:var(--panel);box-shadow:0 4px 24px #0001;border:1px solid var(--line);border-radius:40px;font-size:13px;padding:9px 17px}.art img{width:86%;aspect-ratio:1.16;object-fit:cover;border-radius:32px}
+h1,h2,h3{font-family:var(--font);font-weight:500;letter-spacing:-.045em;line-height:1.08}h1{font-size:clamp(44px,5.4vw,78px);margin:18px 0 22px}h2{font-size:30px;margin:18px 0}p{opacity:.84;max-width:55ch;margin:0 0 24px}.hero p{font-size:19px}.tag,small{color:var(--a);font:600 11px/1.6 system-ui;text-transform:uppercase;letter-spacing:1.8px}.grid{display:grid;grid-template-columns:1.35fr 1fr;gap:7%}.row,section,article{border-top:1px solid var(--line)}.row{padding:16px 0}.row span{display:block}.row i{font-style:normal;color:var(--a)}section{padding-top:12px}.music{background:var(--wash);border-radius:24px;padding:22px 28px;border:none;align-self:start}.music h2{margin-top:6px}.music small{display:block}.music .row{padding:12px 0}.banner{display:block;margin:46px 0;font:italic 25px Georgia;color:var(--a)}article{max-width:710px;margin:48px auto;padding-top:30px;font-size:19px}article p{line-height:1.85}article h1{font-size:clamp(40px,5vw,62px)}dialog{color:inherit;width:min(490px,92%);padding:22px}dialog::backdrop{background:#12172260}input{background:transparent;color:inherit;font:inherit;width:100%;padding:12px;border:1px solid var(--line);border-radius:12px}
+.B nav{position:fixed;bottom:21px;left:50%;transform:translateX(-50%);z-index:4}.B aside{top:20px;bottom:auto;right:50%;transform:translateX(50%)}.B nav a{text-align:center;transition:transform .2s}.B nav a:hover{transform:translateY(-6px)}nav b{display:none}.B nav b{display:block;font-size:22px}.B .hero{background:var(--panel);border:1px solid var(--line);padding:5%;border-radius:36px;margin:24px 0 40px;grid-template-columns:1fr 1.25fr}.B .art{order:-1}.C header{border-bottom:3px double var(--line)}.C nav{background:none;box-shadow:none;border:none}.C .hero{grid-template-columns:1fr 1fr}.C .art{border-left:1px solid var(--line)}.C h1{font-style:italic;font-size:clamp(48px,6vw,86px)}.C .music{border-radius:0;background:none;border-top:1px solid var(--line);padding:24px 0}.C .grid{grid-template-columns:1fr 1fr}.cat h1{font-size:clamp(39px,5vw,65px)}
+@media(max-width:850px){header{flex-wrap:wrap;padding:15px 0}nav,.B nav{order:3;width:100%;overflow:auto;justify-content:space-between}nav a{padding:8px;font-size:12px}.B nav{width:96%;bottom:8px}.B aside,aside{top:auto;bottom:10px;right:50%;transform:translateX(50%);white-space:nowrap}.B aside{bottom:104px}.B nav{bottom:5px}.B nav a{padding:5px}body.B{padding-bottom:180px}.hero,.B .hero,.C .hero,.grid,.C .grid{grid-template-columns:1fr;gap:24px;padding:28px 0}.B .hero{padding:20px}.art{width:min(300px,90%);margin:auto}.B .art{order:0}.C .art{border:0}.hero p{font-size:17px}.grid{padding-top:0}.bar{gap:2px}strong{font-size:22px}}
+
+body:not(.cat,.dark){--bg:white;--ink:#000;--a:#1772d0;--wash:#f5f5f5;--wine:#800000}
+body.dark{--wine:#efb1ad}
+body:not(.cat) nav{box-shadow:0 3px 12px #00000006}
+body:not(.cat) nav .active{color:var(--wine);background:none;font-weight:600}
+body:not(.cat) .music{background:none;padding:12px 0;border-radius:0;border-top:1px solid var(--line)}
+body:not(.cat) h2{color:var(--wine);font:500 23px system-ui;letter-spacing:-.02em;margin:14px 0}
+body:not(.cat) h1{font-size:clamp(36px,4vw,48px);letter-spacing:-.035em}
+body:not(.cat) p{opacity:1;font-size:17px;line-height:1.7;margin-bottom:16px}
+body:not(.cat) main a{color:var(--a)}
+body:not(.cat) main a:hover{text-decoration:underline;text-underline-offset:4px}
+body:not(.cat) small{color:var(--ink);opacity:.67;text-transform:none;letter-spacing:0;font:14px system-ui}
+body:not(.cat) .row small{display:block;margin-bottom:4px}
+body:not(.cat) .row i,body:not(.cat) .tag,body:not(.cat) .banner{display:none}
+body:not(.cat) .pill{background:none;padding:0;font-size:16px}
+body:not(.cat) .art{max-width:330px;justify-self:center;color:var(--wine);width:100%}
+body:not(.cat) .art svg{opacity:.7}
+body:not(.cat) .art button{box-shadow:none}
+body:not(.cat) .hero{padding:36px 0 54px}
+@media(max-width:850px){body:not(.cat) .art{max-width:225px}nav{flex-wrap:wrap;justify-content:center}}
+</style>
+<input type=hidden id=trial value=A>
+<header></header><main><noscript>DS · Quantum many-body dynamics and trapped ions. Please enable JavaScript to explore the site.</noscript></main><dialog><div class=bar><input placeholder="Find a page…" aria-label=Search><button onclick="this.closest('dialog').close()">×</button></div><div id=results></div></dialog>
+<script>
+const $=q=>document.querySelector(q), trial=$('#trial'),dlg=$('dialog')
+let url='',dark=false
+const names=['Home','Research','Writings','Library','meowosenpai','Anime & manga','Music','Journal','What does it mean to forget?','The quiet panels of Yokohama Kaidashi Kikou','A walk without headphones','Dynamical freezing','Why sample once a period?','Cats','The cat at the window']
+const row=(i,k='',title=names[i],href='#'+i)=>'<a class=row href="'+href+'"><span><small>'+k+'</small>'+title+'</span><i>↗</i></a>'
+const songs='<section class=music><h2>♫　Today’s songs</h2>'+row(0,'Ichiko Aoba','Asleep Among Endives','https://www.youtube.com/results?search_query=Ichiko+Aoba+Asleep+Among+Endives')+row(0,'Kenshi Yonezu','Lemon','https://www.youtube.com/watch?v=SX_ViT4Ra7k')+'</section>'
+function art(cat){
+let paths=''
+for(let i=0;i<34;i++)paths+='<ellipse cx="210" cy="166" rx="'+(177-i*.9)+'" ry="'+(49+i*.8)+'" transform="rotate('+i*(trial.value=='B'?10:3.3)+' 210 166)" fill="none" stroke="currentColor" stroke-width=".85"/>'
+return '<div class=art>'+(!cat&&url?'<img alt="DS" src="'+url+'">':'<svg viewBox="0 0 420 350" aria-hidden="true"><circle cx="210" cy="166" r="151" fill="var(--wash)"/>'+(cat?'<circle cx="274" cy="94" r="47" fill="#ed9a83"/><path fill="#352c39" d="M62 287Q116 269 133 214L125 108L173 142Q201 134 225 142L269 106L263 210Q281 242 296 286Z"/><g fill="#ffe8bc"><ellipse cx="167" cy="185" rx="9" ry="13"/><ellipse cx="226" cy="185" rx="9" ry="13"/></g><path d="M60 287H360M278 275Q369 252 329 208" stroke="#352c39" stroke-width="12" stroke-linecap="round" fill="none"/>':paths+'<circle cx="210" cy="166" r="13" fill="currentColor"/><circle cx="338" cy="90" r="7" fill="#e48c62"/>')+'</svg>')+'</div>'
+}
+const pages={
+1:['Research','I study how periodically driven quantum systems retain information and how energy moves between spins and vibrations.',row(11,'01 / Floquet dynamics')+row(12,'02 / Methods')+row(8,'03 / Essay')],
+2:['Writings','Short notes on the physics I’m working through.',row(8,'Physics · Essay')+row(12,'Research notebook')],
+3:['Library','A small reading shelf. Select a book to open its catalogue search.',row(0,'Physics · Richard Feynman','The Character of Physical Law','https://openlibrary.org/search?q=The+Character+of+Physical+Law')+row(0,'Fiction · Yōko Ogawa','The Memory Police','https://openlibrary.org/search?q=The+Memory+Police')],
+5:['Anime & manga','Notes on the worlds I keep returning to.',row(9,'Manga · Spoiler-free')],
+6:['Music','Two songs for the afternoon.',songs],
+7:['Journal','Small observations, collected slowly.',row(10,'Field notes')],
+13:['Cats','An occasional record of feline business.',row(14,'Small stories')],
+8:[names[8],'Imagine preparing two chains of spins, one mostly up and one mostly down. After a thousand cycles of the same drive, can a measurement on a few spins tell you which chain you started with?', '<p>Unitary evolution preserves the overlap between the two states. Yet the information that distinguishes them can spread into correlations involving many spins. A local probe may lose access to it.</p><p>For magnetization M, one test at infinite temperature is C(n) = Tr[M(n)M] / Tr[M²]. A plateau tells us that this particular observable retains memory over the measured window. A longer experiment might still reveal slow decay.</p>'+row(11,'Related research')],
+9:[names[9],'I keep stopping at the panels where the road bends out of sight. My eye follows the line of the asphalt and then has nowhere urgent to go.','<p>In animation the director can hold a landscape for five seconds. On paper I decide how long the wind blows. Sometimes I turn the page immediately. Sometimes I sit with Alpha until I notice how small the café looks against the sky.</p><p>That freedom is part of what I love about this manga. On a second reading, I spend longer in the places where almost nothing happens.</p>'+row(5,'Back to')],
+10:[names[10],'Halfway down the road I caught myself trying to identify a rhythm. A bicycle chain was clicking once per turn.','<p>At the next crossing the bicycle went left. I went straight, still keeping time.</p>'+row(7,'Back to')],
+11:[names[11],'Can a driven spin chain keep a memory of its initial magnetization even as individual spins move?','<p>I look for operators Q that change very little over one period, measuring ‖U†QU − Q‖₂ / ‖Q‖₂. A useful candidate must also overlap with magnetization and remain sufficiently local as the chain grows.</p>'+row(8,'Read next')],
+12:[names[12],'Sampling at the same phase of each cycle gives us one map to iterate, the Floquet operator U.','<p>At cycle n the observable becomes (U†)ⁿ O Uⁿ. A spin can swing through a large angle and return before each sample. To see that motion, we also need measurements inside the period.</p>'+row(1,'Back to')],
+14:[names[14],'The cat watches a pigeon. I watch the cat. The pigeon appears to have other plans.',row(13,'Back to')]}
+function render(){
+let i=Number(location.hash.slice(1))||0;if(!pages[i]&&i!=4)i=0
+let cat=[4,5,6,7,9,10,13,14].includes(i)
+document.body.className=trial.value+(cat?' cat':'')+(dark?' dark':'')
+$('header').innerHTML='<strong><a href="#'+(cat?4:0)+'">'+(cat?'meowosenpai':'DS<span style="color:var(--a)">.</span>')+'</a></strong><nav>'+(cat?[4,5,6,13,7,0]:[0,1,2,3,4]).map((j,n)=>'<a class="'+(j==({8:2,9:5,10:7,11:1,12:2,14:13}[i]??i)?'active':'')+'" href="#'+j+'"><b>'+['⌂','◎','✎','▤','✧','↗'][n]+'</b>'+(cat&&j==0?'DS ↗':cat&&j==4?'Home':names[j])+'</a>').join('')+'</nav><div class=bar><button aria-label="Search pages" onclick="search()">⌕　⌘K</button><button aria-label="Toggle theme" onclick="dark=!dark;render()">'+(dark?'☀':'◐')+'</button></div>'
+let p=pages[i]
+$('main').innerHTML=p?'<article><small>'+ (cat?'meowosenpai':'DS')+'　 /　 '+([9,10,14].includes(i)?'Sample writing':i>=8?'Physics':'Collection')+'</small><h1>'+p[0]+'</h1><p>'+p[1]+'</p>'+p[2]+'</article>':'<div class=hero><div><div class=tag>'+(cat?'meowosenpai　 /　 personal journal':'DS　 /　 Theoretical physics')+'</div><h1>'+(cat?'Life between<br>the panels.':'Hi, I’m DS.')+'</h1><p>'+(cat?'A shelf for manga, anime, songs on repeat and the cats who interrupt my reading.':'I work on quantum many-body dynamics. One question I keep coming back to is why some spin chains remember their initial magnetization even after we drive them for thousands of cycles.</p><p>I also study phonon heating in trapped ions. Outside physics, I write about manga and occasionally about cats.')+'</p><a class=pill href="#'+(cat?5:1)+'">'+(cat?'Browse essays':'Research')+'　→</a>　<a href="#'+(cat?0:4)+'">'+(cat?'Back to DS':'meowosenpai')+' ↗</a></div>'+art(cat)+'</div><div class=grid><section><h2>'+(cat?'From the journal':'Selected writing')+'</h2>'+row(cat?9:8,cat?'Manga':'Physics')+row(cat?10:9,cat?'Journal':'Manga')+row(cat?14:12,cat?'Cats':'Notebook')+'</section>'+songs+'</div><a class=banner href="#'+(cat?0:4)+'">'+(cat?'Return to DS':'Visit meowosenpai')+'　↗</a>'
+document.title=names[i]+' · DS'
+}
+function search(){dlg.showModal();let q=$('dialog input');q.value='';q.focus();q.oninput=()=>$('#results').innerHTML=names.map((n,i)=>n.toLowerCase().includes(q.value.toLowerCase())?row(i):'').join('')||'No matches';q.oninput()}
+dlg.onclick=e=>{if(e.target.closest('a'))dlg.close()}
+document.onkeydown=e=>{if((e.ctrlKey||e.metaKey)&&e.key.toLowerCase()=='k'){e.preventDefault();search()}}
+// Optional portrait: add photo.jpg next to index.html.
+const portrait=new Image()
+portrait.onload=()=>{url='photo.jpg';render()}
+portrait.src='photo.jpg' 
+trial.onchange=render;onhashchange=()=>{render();scrollTo(0,0)};render()
+</script></html>
